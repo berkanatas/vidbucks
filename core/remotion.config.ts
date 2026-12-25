@@ -10,3 +10,8 @@ import { Config } from "@remotion/cli/config";
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
+
+// Optional: use an already installed Chrome Headless Shell instead of downloading one.
+if (process.env.VIDBUCKS_CHROME) {
+  Config.setBrowserExecutable(process.env.VIDBUCKS_CHROME);
+}
